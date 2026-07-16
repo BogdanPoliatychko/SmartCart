@@ -1,0 +1,178 @@
+[
+  {
+    "ID": "A76B3663A4CD47EC",
+    "Name": "METRO Cash Carry",
+    "Description": "Wholesale supermarket for groceries, beverages, household goods and large packages for families and small businesses.",
+    "Rating": 4.4,
+    "RatingsCount": 1195,
+    "Image": "uploads/markets/e591e68f3a5640db91c3928452b76168.png",
+    "Address": {
+      "Country": "Ukraine",
+      "City": "Kharkiv",
+      "Street": "Aerokosmichnyi Ave.",
+      "Building": "187/1",
+      "PostalCode": "61080",
+      "Apartment": "",
+      "Latitude": 49.933049171150415,
+      "Longitude": 36.265038325560994
+    },
+    "Phone": "+380800501401",
+    "Email": "contactcenter@metro.ua",
+    "WebsiteUrl": "https://www.metro.ua",
+    "Status": 0,
+    "OwnerUserID": "1608F0D38A7B433F",
+    "PartnerUserIDs": [
+      "1608F0D38A7B433F",
+      "27D549E5CD584619"
+    ],
+    "CreatedAt": "2024-10-24T12:00:00",
+    "UpdatedAt": "2026-06-23T12:00:00",
+    "IsDeleted": false
+  },
+  {
+    "ID": "3BFA9ABB22D54D08",
+    "Name": "Fozzy Cash Carry",
+    "Description": "Large-format supermarket for weekly family shopping, bulk groceries, drinks, snacks and household essentials.",
+    "Rating": 4.0,
+    "RatingsCount": 973,
+    "Image": "uploads/markets/6ddf12d0c72349c2be66ac7d0e051e32.png",
+    "Address": {
+      "Country": "Ukraine",
+      "City": "Kharkiv",
+      "Street": "Neskorenykh St.",
+      "Building": "9",
+      "PostalCode": "61168",
+      "Apartment": "",
+      "Latitude": 50.027480844076635,
+      "Longitude": 36.331058210736785
+    },
+    "Phone": "+380800300168",
+    "Email": "offer-fozzy@fozzy.ua",
+    "WebsiteUrl": "https://fozzyshop.ua",
+    "Status": 0,
+    "OwnerUserID": "1608F0D38A7B433F",
+    "PartnerUserIDs": [
+      "1608F0D38A7B433F"
+    ],
+    "CreatedAt": "2025-05-22T12:00:00",
+    "UpdatedAt": "2026-06-23T12:00:00",
+    "IsDeleted": false
+  },
+  {
+    "ID": "6AD99076D72343C0",
+    "Name": "EKO Market",
+    "Description": "Neighborhood grocery store for quick everyday purchases, fresh essentials, snacks, drinks and basic household products.",
+    "Rating": 3.6,
+    "RatingsCount": 726,
+    "Image": "uploads/markets/7434cf41e62648459346ca815c148f52.png",
+    "Address": {
+      "Country": "Ukraine",
+      "City": "Kharkiv",
+      "Street": "Aerokosmichnyi Ave.",
+      "Building": "20A",
+      "PostalCode": "61010",
+      "Apartment": "",
+      "Latitude": 49.98153,
+      "Longitude": 36.24426
+    },
+    "Phone": "+380672258079",
+    "Email": "info@eko.com.ua",
+    "WebsiteUrl": "https://eko.zakaz.ua/uk/?referrer=zakaz",
+    "Status": 2,
+    "OwnerUserID": "1608F0D38A7B433F",
+    "PartnerUserIDs": [
+      "1608F0D38A7B433F"
+    ],
+    "CreatedAt": "2025-08-20T12:00:00",
+    "UpdatedAt": "2026-06-21T12:00:00",
+    "IsDeleted": false
+  },
+  {
+    "ID": "200E0FD0FBCC49AD",
+    "Name": "Silpo Food",
+    "Description": "Modern supermarket focused on fresh food, ready-to-eat meals, bakery products and everyday grocery shopping.",
+    "Rating": 4.5,
+    "RatingsCount": 1978,
+    "Image": "uploads/markets/a592e5f1b4c54eabaedc8411ae2906a8.png",
+    "Address": {
+      "Country": "Ukraine",
+      "City": "Kharkiv",
+      "Street": "Hryhoriia Skovorody St.",
+      "Building": "2A",
+      "PostalCode": "61057",
+      "Apartment": "",
+      "Latitude": 49.9917175,
+      "Longitude": 36.2343097
+    },
+    "Phone": "+380800301707",
+    "Email": "program@silpo.ua",
+    "WebsiteUrl": "https://silpo.ua",
+    "Status": 0,
+    "OwnerUserID": "1608F0D38A7B433F",
+    "PartnerUserIDs": [
+      "1608F0D38A7B433F",
+      "27D549E5CD584619"
+    ],
+    "CreatedAt": "2025-04-22T12:00:00",
+    "UpdatedAt": "2026-06-21T12:00:00",
+    "IsDeleted": false
+  },
+  {
+    "ID": "9F3D63398DE84223",
+    "Name": "Auchan Hypermarket",
+    "Description": "Hypermarket with a wide assortment of fresh produce, dairy, meat, frozen goods, drinks and household essentials.",
+    "Rating": 4.2,
+    "RatingsCount": 1562,
+    "Image": "uploads/markets/d0d746a147a0460eadb9060eebb5de0a.png",
+    "Address": {
+      "Country": "Ukraine",
+      "City": "Kharkiv",
+      "Street": "Neskorenykh St.",
+      "Building": "7",
+      "PostalCode": "61168",
+      "Apartment": "",
+      "Latitude": 50.029079949944794,
+      "Longitude": 36.328126109649425
+    },
+    "Phone": "+380800300551",
+    "Email": "pr@auchan.ua",
+    "WebsiteUrl": "https://auchan.ua/ua/produkty-pitanija",
+    "Status": 0,
+    "OwnerUserID": "27D549E5CD584619",
+    "PartnerUserIDs": [
+      "27D549E5CD584619"
+    ],
+    "CreatedAt": "2025-03-18T12:00:00",
+    "UpdatedAt": "2026-06-21T12:00:00",
+    "IsDeleted": false
+  },
+  {
+    "ID": "CBA3B4431DC74EB5",
+    "Name": "ATB Market",
+    "Description": "Convenient discount supermarket with affordable everyday products and a wide range of private-label goods.",
+    "Rating": 4.2,
+    "RatingsCount": 2682,
+    "Image": "uploads/markets/50f560709eb04f21bfc9488ea015df8d.png",
+    "Address": {
+      "Country": "Ukraine",
+      "City": "Kharkiv",
+      "Street": "Peremohy Ave.",
+      "Building": "61",
+      "PostalCode": "61174",
+      "Apartment": "",
+      "Latitude": 50.06198223637884,
+      "Longitude": 36.20235837661155
+    },
+    "Phone": "+380567900900",
+    "Email": "contact@atb.example.com",
+    "WebsiteUrl": "https://www.atbmarket.com",
+    "Status": 0,
+    "OwnerUserID": "27D549E5CD584619",
+    "PartnerUserIDs": [
+      "27D549E5CD584619"
+    ],
+    "CreatedAt": "2025-01-22T12:00:00",
+    "UpdatedAt": "2026-06-22T12:00:00",
+    "IsDeleted": false
+  }
+]
